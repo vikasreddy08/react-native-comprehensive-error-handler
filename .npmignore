@@ -1,0 +1,15 @@
+__tests__/
+*.test.ts
+*.test.tsx
+*.spec.ts
+*.spec.tsx
+tsconfig.json
+.eslintrc.js
+.prettierrc
+.git
+.github
+node_modules/
+coverage/
+.DS_Store
+PACKAGE_SUMMARY.md
+
